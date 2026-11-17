@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #171717;
+    color: #EEECE7;
+}
+body {
+    background-color: #171717;
+    color: #EEECE7;
+}
+
+.logo {
+    color: #B8B8B8;
+    font-size: 45px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    letter-spacing: 6px;
+    margin: 0;
+}
+
+nav {
+    background-color: #242424;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+}
+
+
+nav a {
+    color: #EEECE7;
+    text-decoration: none;
+    margin-right: 30px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #B8B8B8;
+}
+
+@media (max-width: 768px) {
+
+    .footer-container {
+        flex-direction: column;
+    }
+
+    .car-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-container {
+        flex-direction: column;
+    }
+
+    .about-image,
+    .about-text {
+        width: 100%;
+    }
+
+    .about-image img {
+        height: auto;
+    }
+
+    .menu-toggle {
+       display: block;
+       background: none;
+       border: none;
+       color: #EEECE7;
+       font-size: 30px;
+       cursor: pointer;
+    }
+
+    .nav-links {
+       display: none;
+    }
+
+    .nav-links.active {
+       display: flex;
+       flex-direction: column;
+       gap: 20px;
+       width: 100%;
+       padding: 20px 0;
+    }
+
+    nav {
+       flex-wrap: wrap;
+    }
+}
