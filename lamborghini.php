@@ -9,20 +9,9 @@
 </head>
 
 <body>
-    <nav>
-        <h1 class="logo">VELOR</h1>
-
-        <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
-            ☰
-        </button>
-
-        <div class="nav-links">
-            <a href="index.html">Home</a>
-            <a href="index.html#cars">Cars</a>
-            <a href="index.html#about">About Us</a>
-            <a href="index.html#contact">Contact</a>
-        </div>
-    </nav>
+    <?php
+include "includes/nav.php";
+?>
 
     <section class="brand-intro">
         <img src="html.index/images/lamborghini-logo.png" alt="Lamborghini logo">
@@ -91,34 +80,7 @@
             to push the boundaries of automotive performance.
         </p>
     </section>
-    <footer class="footer">
-        <div class="footer-container">
-            <div class="footer-brand">
-                <h2>VELOR</h2>
-                <p>EXCLUSIVE AUTOMOBILES</p>
-                <p>Experience automotive excellence.</p>
-            </div>
-
-            <div class="footer-carbrands">
-                <h3>CAR BRANDS</h3>
-                <a href="lamborghini.html">Lamborghini</a>
-                <a href="#">Ferrari</a>
-                <a href="#">Porsche</a>
-            </div>
-
-            <div class="footer-links">
-                <h3>QUICK LINKS</h3>
-                <a href="index.html">Home</a>
-                <a href="index.html#cars">Our Collection</a>
-                <a href="index.html#about">About Us</a>
-                <a href="index.html#contact">Contact</a>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 VELOR. All rights reserved.</p>
-        </div>
-    </footer>
-    <script src="script.js"></script>
-</body>
-
-</html>
+    
+    <?php
+    include "includes/footer.php";
+    ?>
