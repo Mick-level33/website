@@ -14,7 +14,7 @@ $producten = $pdo->query("SELECT * FROM producten")->fetchAll();
 <section id="cars" class="collection">
     <h2>OUR COLLECTION</h2>
     <p>Discover our exclusive selection of luxury and performance cars.</p>
-   <h2>Onze sneakers</h2>
+   <h2>our cars</h2>
 <div class="brand-selection">
     <div class ="car-grid">
     <?php foreach ($producten as $product) { ?>
@@ -62,3 +62,4 @@ $producten = $pdo->query("SELECT * FROM producten")->fetchAll();
 <?php
 include "includes/footer.php";
 ?>
+ 
