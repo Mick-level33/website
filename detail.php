@@ -2,7 +2,6 @@
 include "includes/db.php";
 // Het id uit de link: detail.php?id=2 geeft 2
 $id = $_GET['id'] ?? 0;
-echo "Je hebt product " . $id . " gekozen.";
 // Haal het product met dit id uit de database
 $stmt = $pdo->prepare("SELECT * FROM producten WHERE id = :id");
 $stmt->execute(['id' => $id]);
@@ -16,7 +15,7 @@ $product = $stmt->fetch();
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Document</title>
-        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="/html.index/style.css">
     </head>
     
     <body>
@@ -25,8 +24,7 @@ $product = $stmt->fetch();
      <section class="details">
         <div class="details-grid">
             <div class="detail-card">
-                <?php echo '<img src= "/html.index/images/' . $product['afbeelding'] . '"alt="Lamborghini Huracán STO">'; ?>
-                <h3><?php echo $product['naam']; ?></h3>
+                <?php echo '<img src="/html.index/images/' . htmlspecialchars($product['afbeelding']) . '" alt="' . htmlspecialchars($product['naam']) . '">'; ?>
                 <p>&euro; <?php echo number_format($product['prijs'], 2, ',', '.'); ?></p>
                 <a href="#">buy</a>
             </div>
@@ -37,7 +35,13 @@ $product = $stmt->fetch();
         </div>
     </section>
 
-    <a href="index.php">&larr; Terug naar alle sneakers</a>
+    
+
+    <a href="index.php" class="return-link">
+    &larr; return to main page
+    </a>
+
+    <?php include "includes/footer.php"; ?>
 </body>
 
 </html>
