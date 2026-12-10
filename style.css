@@ -355,93 +355,6 @@ nav a:hover {
     margin: 0 auto;
 }
 
-.lamborghini-collection {
-    background-color: #242424;
-    padding: 80px 40px;
-    text-align: center;
-}
-
-.lamborghini-collection h2 {
-    color: #EEECE7;
-    font-size: 36px;
-    letter-spacing: 5px;
-    margin-bottom: 40px;
-}
-
-.lamborghini-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 30px;
-}
-
-.lamborghini-card {
-    background-color: #171717;
-    border-radius: 12px;
-    padding: 50px;
-    overflow: hidden;
-    margin-bottom: 30px;
-}
-
-.lamborghini-card img {
-    width: 100%;
-    height: 300px;
-    object-fit: cover;
-    border-radius: 8px;
-}
-
-.lamborghini-card h3 {
-    color: #EEECE7;
-    font-size: 26px;
-    margin-top: 20px;
-    margin-bottom: 15px;
-}
-
-.lamborghini-card p {
-    color: #B8B8B8;
-    font-size: 22px;
-    font-weight: bold;
-    margin-bottom: 25px;
-}
-
-.lamborghini-card a {
-    display: inline-block;
-    background-color: #B8B8B8;
-    color: #171717;
-    padding: 14px 30px;
-    text-decoration: none;
-    border-radius: 6px;
-    font-weight: bold;
-    transition: 0.3s;
-}
-
-.lamborghini-card a:hover {
-    background-color: #EEECE7;
-    color: #242424;
-}
-
-.lamborghini-about {
-    background-color: #171717;
-    padding: 80px 40px;
-    text-align: center;
-}
-
-.lamborghini-about h2 {
-    color: #EEECE7;
-    font-size: 36px;
-    letter-spacing: 5px;
-    margin-bottom: 30px;
-}
-
-.lamborghini-about p {
-    color: #B8B8B8;
-    font-size: 18px;
-    line-height: 1.8;
-    max-width: 800px;
-    margin: 0 auto;
-}
-
-/* revuelto */
-
 
 
 
@@ -618,6 +531,23 @@ nav a:hover {
     color: #171717;
 }
 
+.buy-button {
+    display: inline-block;
+    background: #B8B8B8;
+    color: #171717;
+    padding: 16px 45px;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 2px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.buy-button:hover {
+    background: #EEECE7;
+    transform: translateY(-2px);
+}
+
 @media (max-width: 900px) {
     .details {
         padding: 50px 25px;
@@ -661,5 +591,232 @@ nav a:hover {
     .return-link {
         font-size: 12px;
         padding: 12px 20px;
+    }
+}
+
+/*bestel css*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #171717;
+    color: #EEECE7;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid #444;
+}
+
+.logo {
+    font-size: 35px;
+    font-weight: bold;
+    font-style: italic;
+    letter-spacing: 8px;
+    color: #B8B8B8;
+    text-decoration: none;
+}
+
+header span {
+    color: #B8B8B8;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.checkout-title {
+    text-align: center;
+    padding: 60px 20px 40px;
+}
+
+.checkout-title h1 {
+    font-size: 36px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.checkout-title p {
+    color: #B8B8B8;
+}
+
+.checkout {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 40px;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 30px 70px;
+    align-items: start;
+}
+
+.customer-details,
+.order-summary {
+    background: #222222;
+    border: 1px solid #383838;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+h2 {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.customer-details h2:not(:first-child) {
+    margin-top: 30px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    color: #B8B8B8;
+    margin-bottom: 8px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    background: #171717;
+    color: #EEECE7;
+    border: 1px solid #444;
+    padding: 14px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    outline: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #B8B8B8;
+}
+
+.input-row {
+    display: flex;
+    gap: 15px;
+}
+
+.input-group {
+    flex: 1;
+    min-width: 0;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.order-summary img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.order-summary h3 {
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 18px;
+    color: #B8B8B8;
+}
+
+.total {
+    border-top: 1px solid #444;
+    border-bottom: 1px solid #444;
+    padding: 25px 0;
+    margin: 25px 0;
+}
+
+.total span {
+    color: #B8B8B8;
+}
+
+.total h2 {
+    font-size: 35px;
+    margin: 10px 0 0;
+}
+
+.terms {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0 25px;
+    line-height: 1.5;
+}
+
+.terms input {
+    width: auto;
+    margin: 0;
+    accent-color: #B8B8B8;
+}
+
+button {
+    width: 100%;
+    background: #B8B8B8;
+    color: #171717;
+    padding: 18px;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #EEECE7;
+    transform: translateY(-2px);
+}
+
+.secure {
+    text-align: center;
+    font-size: 12px;
+    color: #888;
+    margin-top: 18px;
+}
+
+footer {
+    border-top: 1px solid #444;
+    padding: 30px;
+    text-align: center;
+    color: #B8B8B8;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+@media (max-width: 800px) {
+    .checkout {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .checkout-title h1 {
+        font-size: 25px;
+    }
+
+    .customer-details,
+    .order-summary {
+        padding: 20px;
+    }
+
+    .input-row {
+        flex-direction: column;
+        gap: 0;
     }
 }

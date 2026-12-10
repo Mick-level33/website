@@ -26,7 +26,9 @@ $product = $stmt->fetch();
             <div class="detail-card">
                 <?php echo '<img src="/html.index/images/' . htmlspecialchars($product['afbeelding']) . '" alt="' . htmlspecialchars($product['naam']) . '">'; ?>
                 <p>&euro; <?php echo number_format($product['prijs'], 2, ',', '.'); ?></p>
-                <a href="#">buy</a>
+                <a href="bestel.php?id=<?php echo $product['id']; ?>" class="buy-button">
+    BUY NOW
+</a>
             </div>
             <div class="details-text">
                 <h2><?php echo $product['naam']; ?></h2>

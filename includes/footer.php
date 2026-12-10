@@ -10,8 +10,6 @@
     <div class="footer-carbrands">
         <h3>CAR BRANDS</h3>
         <a href="lamborghini.html">Lamborghini</a>
-        <a href="#">Ferrari</a>
-        <a href="#">Porsche</a>
     </div>
 
     <div class="footer-links">
